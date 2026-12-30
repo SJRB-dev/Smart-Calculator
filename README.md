@@ -1,5 +1,6 @@
 # Smart-Calculator
 A Python-based smart calculator that performs basic and advanced mathematical operations through a simple, interactive interface.
+
 📌 Overview:
 Smart Calculator is a Python project that allows users to perform mathematical calculations quickly and efficiently. It provides a menu-driven interface where users can select an operation, enter their values, and receive calculated results.
 The project is also an opportunity to practise Python programming concepts, including functions, user input, conditional statements, error handling, and mathematical operations.
