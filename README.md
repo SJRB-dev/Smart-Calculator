@@ -7,7 +7,7 @@ The project is also an opportunity to practise Python programming concepts, incl
 
  ✨Features:
  The calculator supports the following operations: Addition, Substraction, Multiplication, Division, Percentage, Power, Square Root and custom Calculations( Allows users to enter their own mathematical expressions instead of selecting only predefined operations).
- This project was developed to improve practical Python programming skills, particularly:
+ This project was developed to improve practical Python programming skills
  
 🎯 Project Objectives
 Understanding and implementing functions.
